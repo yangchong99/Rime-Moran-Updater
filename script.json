@@ -1,0 +1,43 @@
+{
+  "intentInputTypes": [],
+  "version": "1.0.0",
+  "runInApp": false,
+  "iconImage": "https://raw.githubusercontent.com/rimeinn/rime-moran/main/etc/screenshot-bql.png",
+  "localizedNames": {
+    "de": "",
+    "it": "",
+    "es": "",
+    "zh": "",
+    "pt": "",
+    "ja": "",
+    "en": "",
+    "ru": "",
+    "fr": ""
+  },
+  "author": {
+    "name": "Minis",
+    "email": null,
+    "homepage": "https://github.com/rimeinn/rime-moran"
+  },
+  "name": "魔然方案更新",
+  "icon": "keyboard",
+  "contributors": [],
+  "description": "魔然 (Moran) 方案下载更新",
+  "color": "rgba(74, 144, 226, 1)",
+  "remoteResource": {
+    "url": "",
+    "hash": "",
+    "autoUpdateInterval": null
+  },
+  "localizedDescriptions": {
+    "en": "",
+    "pt": "",
+    "zh": "",
+    "ja": "",
+    "it": "",
+    "de": "",
+    "es": "",
+    "fr": "",
+    "ru": ""
+  }
+}
